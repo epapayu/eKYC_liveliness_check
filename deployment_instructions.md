@@ -11,7 +11,7 @@ This document details how to deploy the eKYC Verification web application for lo
 *   Ensure you are logged in and have set your default project where Vertex AI is enabled:
     ```bash
     gcloud auth login
-    gcloud config set project yuyun2025
+    gcloud config set project YOUR_GCP_PROJECT_ID
     ```
 *   Authenticate your local **Application Default Credentials (ADC)**:
     ```bash
@@ -34,9 +34,9 @@ This document details how to deploy the eKYC Verification web application for lo
 3.  **Remote Cloudtop Port Forwarding (If Applicable)**:
     If you are running the server on a remote Cloudtop VM, open a terminal on your local physical machine and forward the port:
     ```bash
-    ssh -L 8000:localhost:8000 pangyun.corp.google.com
+    ssh -L 8000:localhost:8000 YOUR_CLOUDTOP_HOSTNAME
     ```
-4.  Open your web browser to `http://localhost:8000`, enter your Name, Project ID (`yuyun2025`), and click **Connect**!
+4.  Open your web browser to `http://localhost:8000`, enter your Name, Project ID (`YOUR_GCP_PROJECT_ID`), and click **Connect**!
 
 ---
 
@@ -51,7 +51,7 @@ gcloud run deploy ekyc-live-agent \
     --source . \
     --region us-central1 \
     --allow-unauthenticated \
-    --project yuyun2025
+    --project YOUR_GCP_PROJECT_ID
 ```
 
 ---
@@ -67,7 +67,7 @@ Create a dedicated `terraform/` folder and place the following files inside it:
 variable "project_id" {
   type        = string
   description = "The GCP Project ID to deploy resources into"
-  default     = "yuyun2025"
+  default     = "YOUR_GCP_PROJECT_ID"
 }
 
 variable "region" {

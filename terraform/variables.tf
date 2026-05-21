@@ -1,7 +1,7 @@
 variable "project_id" {
   type        = string
   description = "The GCP Project ID to deploy resources into"
-  default     = "yuyun2025"
+  default     = "YOUR_GCP_PROJECT_ID"
 }
 
 variable "region" {
