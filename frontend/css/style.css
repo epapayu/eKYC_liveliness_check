@@ -1,0 +1,25 @@
+/* Chat message styles */
+#chatContainer .system {
+  @apply text-slate-400 text-center text-xs bg-slate-900/50 border border-slate-800/60 rounded-lg py-2 px-3 font-mono my-2;
+}
+#chatContainer .user {
+  @apply bg-indigo-600 text-slate-100 rounded-2xl rounded-tr-none max-w-[85%] self-end ml-auto py-2.5 px-4 text-sm shadow-md w-fit my-2 block;
+}
+#chatContainer .user-transcript {
+  @apply text-slate-300 bg-slate-700/40 border border-slate-700/60 rounded-2xl rounded-tr-none max-w-[85%] self-end ml-auto py-2 px-3 text-sm w-fit italic my-2 block;
+}
+#chatContainer .assistant {
+  @apply bg-slate-700 text-slate-100 rounded-2xl rounded-tl-none max-w-[85%] mr-auto py-2.5 px-4 text-sm shadow-md w-fit leading-relaxed my-2 block;
+}
+
+/* Quick Scrollbar overrides */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 3px;
+}
