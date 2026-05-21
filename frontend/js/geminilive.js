@@ -85,7 +85,8 @@ class GeminiLiveAPI {
   constructor(projectId, expectedUserName = "John Doe") {
     this.projectId = projectId;
     this.expectedUserName = expectedUserName;
-    this.proxyUrl = `ws://${window.location.host}/ws`;
+    const wsProtocol = window.location.protocol === "https:" ? "wss:" : "ws:";
+    this.proxyUrl = `${wsProtocol}//${window.location.host}/ws`;
     this.model = "gemini-live-2.5-flash-native-audio";
     this.modelUri = `projects/${this.projectId}/locations/us-central1/publishers/google/models/${this.model}`;
     
